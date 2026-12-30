@@ -48,18 +48,26 @@ pnpm new-post my-new-post
 
 ## Deployment
 
-The site is a static Astro build and is deployed to Vercel from the `main` branch.
+The site is deployed to GitHub Pages from the `main` branch via `.github/workflows/deploy.yml`.
 
-Recommended Vercel settings:
+1. Make sure the repository is public (or use a GitHub plan that supports Pages in private repositories).
+2. In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
+3. Push to `main` or run the **Deploy to GitHub Pages** workflow manually.
+4. In **Settings → Pages → Custom domain**, set `vsapi.ru` and enable **Enforce HTTPS**.
 
-- Framework Preset: `Astro`
-- Root Directory: `./`
-- Install Command: `pnpm install`
-- Build Command: `pnpm build`
-- Output Directory: `dist`
-- Node.js Version: `22.x`
+The workflow runs `pnpm check`, `pnpm type-check`, and `pnpm build` before uploading `dist/`. `pnpm build` runs both `astro build` and `pagefind --site dist`, so the search index is included in the deployment.
 
-`pnpm build` runs both `astro build` and `pagefind --site dist`, so the search index is included in the deployment.
+DNS records for Selectel:
+
+```text
+A      @    185.199.108.153
+A      @    185.199.109.153
+A      @    185.199.110.153
+A      @    185.199.111.153
+CNAME  www  vsapi-mp4.github.io
+```
+
+`public/CNAME` and `public/.nojekyll` are included in the build output.
 
 ## License
 
