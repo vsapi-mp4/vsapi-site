@@ -1,6 +1,7 @@
 import { defineCollection, z } from "astro:content";
+import type { CollectionConfig } from "astro/content/config";
 
-const postsCollection = defineCollection({
+const postsCollection: CollectionConfig<z.ZodType> = defineCollection({
 	schema: z.object({
 		title: z.string(),
 		published: z.date(),
@@ -19,10 +20,13 @@ const postsCollection = defineCollection({
 		nextSlug: z.string().default(""),
 	}),
 });
-const specCollection = defineCollection({
+const specCollection: CollectionConfig<z.ZodType> = defineCollection({
 	schema: z.object({}),
 });
-export const collections = {
+export const collections: {
+	posts: CollectionConfig<z.ZodType>;
+	spec: CollectionConfig<z.ZodType>;
+} = {
 	posts: postsCollection,
 	spec: specCollection,
 };

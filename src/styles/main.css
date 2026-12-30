@@ -112,6 +112,24 @@
     }
 }
 
+#banner.banner-blend-background {
+    background-color: var(--page-bg-dark);
+    isolation: isolate;
+}
+
+#banner.banner-blend-background img {
+    mix-blend-mode: screen;
+}
+
+#banner.banner-blend-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--page-bg-light);
+    mix-blend-mode: darken;
+    pointer-events: none;
+}
+
 .custom-md img, #post-cover img {
     @apply cursor-zoom-in
 }

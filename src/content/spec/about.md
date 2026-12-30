@@ -1,9 +1,15 @@
 # About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
 
-::github{repo="saicaca/fuwari"}
+I'm just making some sticky noise on the internet. If you think the world looks good, guess what? It does.
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+## My work online
+
+- [Vsapi](https://www.youtube.com/@vsapi.mp4) YouTube channel. Created & produced by me
+
+## Help wanted
+
+Making sticky noise is fun, but making it alone gets loud. I’m looking for a few like-minded people to team up with on the channel — whether you’re into video editing, sound design, writing, or just have weird ideas worth bringing to life.
+
+No corporate vibes or strict resumes required. If you like what I’m doing and want to build cool stuff together, reach out.
+
+If you want in, [vsapi.mp4@gmail.com](mailto:vsapi.mp4@gmail.com)

@@ -3,6 +3,7 @@ import type { AUTO_MODE, DARK_MODE, LIGHT_MODE } from "@constants/constants";
 export type SiteConfig = {
 	title: string;
 	subtitle: string;
+	description: string;
 
 	lang:
 		| "en"
@@ -24,6 +25,7 @@ export type SiteConfig = {
 		enable: boolean;
 		src: string;
 		position?: "top" | "center" | "bottom";
+		blendWithThemeBackground?: boolean;
 		credit: {
 			enable: boolean;
 			text: string;
@@ -42,6 +44,7 @@ export type Favicon = {
 	src: string;
 	theme?: "light" | "dark";
 	sizes?: string;
+	rel?: "icon" | "apple-touch-icon";
 };
 
 export enum LinkPreset {
